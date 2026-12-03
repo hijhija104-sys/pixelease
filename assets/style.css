@@ -14,13 +14,12 @@ header{border-bottom:1px solid var(--grey);position:sticky;top:0;background:#fff
 .card{border:1px solid var(--grey);border-radius:12px;padding:20px;background:#fff}.card h3{margin:6px 0;color:var(--navy)}
 .drop{border:2px dashed #93c5fd;border-radius:12px;padding:36px;text-align:center;background:#f8fbff;cursor:pointer}
 .drop.drag{background:#dbeafe}
-input,select{padding:10px;border:1px solid var(--grey);border-radius:8px;font-size:15px;margin:4px 0;width:100%}
+input,select{padding:10px;border:1px solid var(--grey);border-radius:8px;font-size:16px;margin:4px 0;width:100%}
 label{font-weight:600;font-size:14px}
 .row{display:flex;gap:16px;flex-wrap:wrap}.col{flex:1;min-width:240px}
 img.preview{max-width:100%;border:1px solid var(--grey);border-radius:8px}img.preview:not([src]){display:none}
 .meta{background:#f9fafb;border:1px solid var(--grey);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap}
 .err{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;padding:12px;border-radius:8px;margin:10px 0}
 footer{border-top:1px solid var(--grey);margin-top:40px;padding:28px 20px;background:#f9fafb;font-size:14px}
-.adslot{border:1px dashed var(--grey);color:var(--muted);text-align:center;padding:18px;margin:24px 0;border-radius:8px;font-size:13px}
-@media(max-width:640px){.hero h1{font-size:30px}}
+@media(max-width:640px){.hero h1{font-size:30px}.navlinks{gap:6px}.navlinks a{display:inline-block;padding:12px 8px}body{overflow-x:hidden}}
 canvas#cropCanvas{max-width:100%;border:1px solid var(--grey);touch-action:none}
