@@ -1,0 +1,26 @@
+
+:root{--blue:#2563eb;--navy:#0f2044;--light:#eff6ff;--grey:#e5e7eb;--text:#1f2937;--muted:#6b7280}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{border-bottom:1px solid var(--grey);position:sticky;top:0;background:#fff;z-index:10}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;color:var(--navy)}.logo span{color:var(--blue)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}.navlinks a{color:var(--text)}
+.hero{background:var(--light);padding:56px 20px;text-align:center}.hero h1{color:var(--navy);font-size:40px;margin:0 0 10px}.hero p{font-size:19px;color:var(--muted)}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 22px;border-radius:8px;border:0;cursor:pointer;font-size:16px}.btn:hover{background:#1d4ed8;text-decoration:none}
+.btn2{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.wrap{max-width:1100px;margin:auto;padding:28px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{border:1px solid var(--grey);border-radius:12px;padding:20px;background:#fff}.card h3{margin:6px 0;color:var(--navy)}
+.drop{border:2px dashed #93c5fd;border-radius:12px;padding:36px;text-align:center;background:#f8fbff;cursor:pointer}
+.drop.drag{background:#dbeafe}
+input,select{padding:10px;border:1px solid var(--grey);border-radius:8px;font-size:15px;margin:4px 0;width:100%}
+label{font-weight:600;font-size:14px}
+.row{display:flex;gap:16px;flex-wrap:wrap}.col{flex:1;min-width:240px}
+img.preview{max-width:100%;border:1px solid var(--grey);border-radius:8px}
+.meta{background:#f9fafb;border:1px solid var(--grey);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap}
+.err{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;padding:12px;border-radius:8px;margin:10px 0}
+footer{border-top:1px solid var(--grey);margin-top:40px;padding:28px 20px;background:#f9fafb;font-size:14px}
+.adslot{border:1px dashed var(--grey);color:var(--muted);text-align:center;padding:18px;margin:24px 0;border-radius:8px;font-size:13px}
+@media(max-width:640px){.hero h1{font-size:30px}}
+canvas#cropCanvas{max-width:100%;border:1px solid var(--grey);touch-action:none}

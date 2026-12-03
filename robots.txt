@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pixelease.pages.dev/sitemap.xml
