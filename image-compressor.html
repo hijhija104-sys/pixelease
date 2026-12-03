@@ -23,7 +23,7 @@ async function compress(){if(!cur){showErr('Choose an image first.');return}let 
  outBlob=b;document.getElementById('outPrev').src=URL.createObjectURL(b);let saved=curFile?Math.max(0,Math.round((1-b.size/curFile.size)*100)):0;
  document.getElementById('meta2').textContent=`${fmt(b.size)} — ${saved}% smaller${t&&b.size>t?'\nNote: closest possible result is above your target at acceptable quality.':''}`;
  let dl=document.getElementById('dl');dl.style.display='inline-block';dl.onclick=()=>download(b,'pixelease-compressed.'+(f==='image/png'?'png':f==='image/webp'?'webp':'jpg'))}
-</script></main><div class="adslot" aria-label="Advertisement placeholder">Advertisement area — ads will only appear here after network approval</div>
+</script></main>
 <footer><div class="wrap"><strong>PixelEase</strong> — Free online image tools. All processing happens in your browser; your images are not uploaded to our servers.<br>
-<a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/disclaimer.html">Disclaimer</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/sitemap.xml">Sitemap</a><p>© 2026 PixelEase. Tools work best in current Chrome, Edge, Firefox and Safari.</p></div></footer>
+<a href="/blog.html">Guides</a> · <a href="/privacy-policy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/disclaimer.html">Disclaimer</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/sitemap.xml">Sitemap</a><p>© 2026 PixelEase. Tools work best in current Chrome, Edge, Firefox and Safari.</p></div></footer>
 </body></html>
