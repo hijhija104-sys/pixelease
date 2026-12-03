@@ -19,14 +19,14 @@ A complete static website. All image processing runs in the visitor's browser (C
 Why Cloudflare Pages: on the free plan, static bandwidth is unlimited and commercial use is allowed. Vercel's free Hobby plan is non-commercial only, and Netlify's free plan is limited to 300 credits/month — see `reports/seo-and-growth-plan.md` research notes (checked December 2026).
 
 ## Updating the production URL
-All pages currently use the provisional base `https://pixelease.pages.dev` in canonical tags, Open Graph URLs and the sitemap. That address is **not** confirmed as available — Cloudflare assigns your real address during deployment. After deployment, update it like this:
+All pages use the production base `https://pixelease-1hw.pages.dev` in canonical tags, Open Graph URLs and the sitemap (confirmed live on Cloudflare Pages, December 2026). If your production URL ever changes, update it like this:
 
 1. Open `build.py` in any text editor and find the line near the top that starts with `BASE=`.
-2. Replace `https://pixelease.pages.dev` between the quotes with your real confirmed URL (no trailing slash). Save the file.
+2. Replace `https://pixelease-1hw.pages.dev` between the quotes with your new URL (no trailing slash). Save the file.
 3. Run the generator (see "Regenerating the site" below). It rewrites the HTML pages, `sitemap.xml` and `robots.txt` with the new address — in the same folder as `build.py`, wherever that folder is on your computer.
 4. Upload the changed files to GitHub (on your repository page: **Add file → Upload files**, drag in the updated files, commit). Cloudflare Pages redeploys automatically after the upload.
 
-*Without the script:* find-and-replace `https://pixelease.pages.dev` in every `*.html` file, in `blog/*.html`, in `sitemap.xml`, and in `robots.txt`.
+*Without the script:* find-and-replace `https://pixelease-1hw.pages.dev` in every `*.html` file, in `blog/*.html`, in `sitemap.xml`, and in `robots.txt`.
 
 ## Regenerating the site
 `build.py` is an optional helper that rewrites all HTML pages, `sitemap.xml`, `robots.txt`, the stylesheet and the shared script from the templates inside it.

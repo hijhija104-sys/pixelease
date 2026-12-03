@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>YouTube Banner Resizer | PixelEase</title><meta name="description" content="Resize an image to the YouTube banner size 2560x1440 and check the safe area."><link rel="canonical" href="https://pixelease.pages.dev/youtube-banner-resizer.html">
-<meta property="og:url" content="https://pixelease.pages.dev/youtube-banner-resizer.html"><meta property="og:title" content="YouTube Banner Resizer | PixelEase"><meta property="og:description" content="Resize an image to the YouTube banner size 2560x1440 and check the safe area."><meta property="og:type" content="website">
+<title>YouTube Banner Resizer | PixelEase</title><meta name="description" content="Resize an image to the YouTube banner size 2560x1440 and check the safe area."><link rel="canonical" href="https://pixelease-1hw.pages.dev/youtube-banner-resizer.html">
+<meta property="og:url" content="https://pixelease-1hw.pages.dev/youtube-banner-resizer.html"><meta property="og:title" content="YouTube Banner Resizer | PixelEase"><meta property="og:description" content="Resize an image to the YouTube banner size 2560x1440 and check the safe area."><meta property="og:type" content="website">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/style.css"><script src="/assets/common.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"PixelEase - YouTube Banner Resizer","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 </head><body><header><nav class="nav" aria-label="Main"><a class="logo" href="/">Pixel<span>Ease</span></a>
@@ -10,7 +10,7 @@
 <label><input type="checkbox" id="showSafe" checked style="width:auto"> Show safe-area overlay on the preview (preview only — it is never part of the downloaded file)</label>
 <div style="position:relative;max-width:900px;margin:14px 0;aspect-ratio:16/9;background:#f3f4f6">
 <img class="preview" id="outPrev" alt="Banner preview with safe area overlay" style="width:100%;height:100%;object-fit:cover;display:block">
-<div id="safeOverlay" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60.3%;height:29.3%;border:3px dashed #dc2626;background:rgba(220,38,38,0.10);display:flex;align-items:center;justify-content:center;color:#dc2626;font-weight:700;text-align:center;pointer-events:none">SAFE AREA<br><span style="font-weight:400;font-size:13px">Keep text, logos and faces inside this box</span></div>
+<div id="safeOverlay" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60.3%;height:29.3%;border:3px dashed #dc2626;background:rgba(220,38,38,0.10);display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;color:#dc2626;font-weight:700;font-size:15px;line-height:1.3;text-align:center;pointer-events:none;padding:6px">SAFE AREA<span style="font-weight:400;font-size:12px">Keep text, logos and faces inside this box</span></div>
 </div>
 <p><button class="btn" onclick="makeBanner()">Create 2560 × 1440 Banner</button> <button class="btn" id="dl" style="display:none">Download Clean Banner (no overlay)</button></p>
 <div class="meta" id="meta2">No banner created yet</div>
