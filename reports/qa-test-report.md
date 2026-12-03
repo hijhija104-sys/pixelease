@@ -50,3 +50,17 @@
 - Test D (preserve project files): PASS — md5 checksums of README.md and all reports/ files identical before and after regeneration.
 **Cloudflare instructions re-verified** against official Cloudflare Pages documentation (Static HTML guide + Build configuration, accessed 2 Dec 2026): no-framework sites use a blank build command (or `exit 0`), and the build output directory is the folder containing the site content — `/` (repository root) for PixelEase. README updated to state this with sources.
 **Full static audit re-run after the fix:** 28/28 canonical == og:url == sitemap, no broken links, no missing assets, no duplicate titles, all 16 tool pages present. Browser tool tests from the v2 audit remain valid — no tool code changed in v2.1 (only the generator's output path, README and this report).
+
+---
+## LIVE WEBSITE AUDIT — 2 Dec 2026 (published site, browser-tested)
+Live URL audited: https://pixelease-1hw.pages.dev — full browser audit with a real sample image (800×600 PNG, 94.9 KB), ~22:13–22:23 PST.
+- **All 28 pages: PASS** — load live with styling and correct titles; no 404, blank page or Cloudflare error anywhere. Nav and footer links clicked live and correct.
+- **Tools live: 14 PASS, 2 PARTIAL.** PASS: Compressor (94.9 KB → 13.2 KB, "86% smaller"; empty-input error shown), Converter, JPG→PNG, PNG→JPG, WebP Converter, Cropper (real drag-crop 721×213 output), Dimensions Checker (exact: 800×600, 94.9 KB, 4:3), Aspect Calculator (16:9), Metadata Viewer, Base64, Favicon Generator (6 sizes), Social Resizer (1080×1080 exact), YouTube Thumbnail (1280×720 exact), YouTube Banner (overlay visible; output verified 2560×1440).
+- **Defects found live and FIXED in source (v2.3), retested locally in Chromium:**
+  1. Sitemap/robots/canonicals used the provisional `pixelease.pages.dev` → BASE changed to the confirmed `https://pixelease-1hw.pages.dev`, all files regenerated and re-audited (28/28 consistent).
+  2. Resizer preset 1280×720 produced 1280×960 (aspect lock silently overrode the preset at resize time) → presets/percentages now visibly switch the lock OFF and produce the exact chosen size; retest: exactly 1280×720. Typing with the lock ON still syncs both directions.
+  3. Background Color Changer: colour control rendered as an unusable grey bar and gave no confirmation → proper 48px colour picker, result text with colour/size, explicit Download button; retest with a transparent image: corner pixel measured exactly #0044ff as chosen.
+  4. Cosmetic: empty preview boxes showed broken-image icons → previews hidden until an image is loaded; banner SAFE AREA label/caption overlap → stacked layout with spacing; hero H1 line-height added.
+- **Responsive:** live browser session could not set exact viewport widths; observed at ~1919px and ~810px with no horizontal overflow and usable controls. Emulated 375px/768px checks were done in the v2 local audit. Physical-device testing: NOT performed.
+- **Privacy:** no network inspector was available in the live browser session (packet-level check NOT performed). Consistent observations: instant processing with no upload delay, no third-party/analytics/ad scripts in any page, and the code audit (v2) found no network-send code at all. The published Privacy Policy matches the implementation.
+- **Still open:** Contact page has no email yet (owner to provide — placeholder is honest, not a defect of code). The domain fix must be pushed to GitHub for Cloudflare to redeploy; until then the LIVE sitemap/canonicals still show the old provisional domain.
